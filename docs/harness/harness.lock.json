@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "source": "hipchin/my-knowledge/00_System/dev-harness",
+  "source_commit": "d569b7cec65abb253741724af86ddc20aa55fca5",
+  "files": {
+    "docs/harness/DESIGN_PRINCIPLES.md": "673932c09b5ae1a94d8a1daa1c364fceb42ef12eca7b8369898bcfb902656629",
+    "docs/harness/DEFINITION_OF_DONE.md": "114866b6738662863b75709dcc2eb949e7483866fae87ccf653a333afde86d08",
+    "docs/harness/SECURITY_CHECKLIST.md": "0f67db4287430fb7fd3a4a2a9c6921f8b43eed1a999a1e63043b3414b17af9b8",
+    "docs/harness/AGENT_SAFETY.md": "e3ac6a309e9a4f3128d8280007d2b8eb7b64fb77cdc5d5f7e70becbbb090b5b5",
+    "docs/harness/PLAN_TEMPLATE.md": "a16337b23ac4684840708de007292ae4b600155a025e4de358b5f75e64e05144",
+    "docs/harness/UI_UX_DESIGN.md": "8914b9ba0ba76d77d0a4231d2d5720f2723772468cc4fbc2550599a520b59f68"
+  }
+}

@@ -1,4 +1,4 @@
-<!-- harness:pr-template（共通ハーネスから配布。原本は hipchin/my-knowledge の 00_System/dev-harness/PULL_REQUEST_TEMPLATE.md） -->
+<!-- harness:pr-template:begin（共通ハーネスから配布。この区間は自動同期で上書きされる。プロジェクト固有の欄はこの区間の外に書く） -->
 ## 変更内容
 <!-- 何を、なぜ変えたか。専門用語を避けて -->
 
@@ -15,3 +15,4 @@
 
 ## セキュリティ照合
 <!-- docs/harness/SECURITY_CHECKLIST.md の該当項目と結果。該当しなければ「該当なし」 -->
+<!-- harness:pr-template:end -->
