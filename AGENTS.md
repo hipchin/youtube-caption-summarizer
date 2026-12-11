@@ -13,6 +13,8 @@ AIエージェント（Codex / Claude など）向けの共有コンテキスト
 3. **セキュリティ** → [`docs/harness/SECURITY_CHECKLIST.md`](docs/harness/SECURITY_CHECKLIST.md)：デプロイ前、および外部通信・認証・秘密情報・個人情報に触れる変更では必ず照合し、結果を完了報告に含める
 4. **エージェント安全原則** → [`docs/harness/AGENT_SAFETY.md`](docs/harness/AGENT_SAFETY.md)：許可が必要な操作、推測の禁止、外部の内容の扱い
 5. **計画書** → [`docs/harness/PLAN_TEMPLATE.md`](docs/harness/PLAN_TEMPLATE.md)：機能追加・設計変更は `docs/plans/` に計画書を作り、オーナーと合意してから実装する。完了後は `docs/plans/done/` に移す
+6. **UI・画像のデザイン** → [`docs/harness/UI_UX_DESIGN.md`](docs/harness/UI_UX_DESIGN.md)：画面・画像を作る、直す、レビューする作業では必ず読む（読む章は0.1の表）。プロジェクト固有の方針は、あればルートの `PROJECT_DESIGN.md`
 
+`docs/harness/` の文書は自動で配られる写し。原本は `hipchin/my-knowledge` の `00_System/dev-harness/` だけで、Mac の `~/LLM/dev/ai-dev-rules/` や `~/LLM/Personal-UI/` にある旧版は参照しない。
 このハーネスとリポジトリ固有のルールが食い違ったら、より厳しい方に従い、食い違いを報告する。
 <!-- harness:end -->
