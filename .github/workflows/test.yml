@@ -1,0 +1,22 @@
+name: Test
+
+# 共通ハーネス（docs/harness/DEFINITION_OF_DONE.md）のマージ基準のため、
+# PRのたびに自動テストを実行する。赤のPRはマージしない。
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run tests
+        run: npm test
