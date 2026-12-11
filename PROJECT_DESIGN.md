@@ -1,6 +1,6 @@
 # PROJECT_DESIGN
 
-共通ルール（`Personal-UI/DESIGN.md`, `TOKENS.md`）を前提とする。ここにはこのプロジェクト固有の内容だけを書く。
+共通ルール（`docs/harness/UI_UX_DESIGN.md`。旧 `Personal-UI/DESIGN.md`, `TOKENS.md` を統合したもの）を前提とする。ここにはこのプロジェクト固有の内容だけを書く。
 
 ## 1. Product type
 

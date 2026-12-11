@@ -1,5 +1,5 @@
 > 原本: `hipchin/my-knowledge` の `00_System/dev-harness/`。各リポジトリの `docs/harness/` はその写し。
-> 本文はオーナーの `~/LLM/dev/ai-dev-rules/ai-agent-safety-principles.md`（2026-09-18版）をそのまま収録し、末尾に共通ハーネスでの追補を加えたもの。
+> このファイルが唯一の原本。本文は旧原本 `~/LLM/dev/ai-dev-rules/ai-agent-safety-principles.md`（2026-09-18版）を2026-12-11に移したもので、末尾に共通ハーネスでの追補を加えている。旧原本は使わない。
 
 # AIエージェント設計時の安全原則
 
